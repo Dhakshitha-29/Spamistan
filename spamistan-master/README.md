@@ -1,4 +1,4 @@
-# Spamistan 💬
+# Spamistan 
 
 ## Overview
 
@@ -90,7 +90,7 @@ Open the URL in your browser to use the chat app.
 
 ---
 
-## Running with Docker 🐳
+## Running with Docker 
 
 The project is also containerized and available on Docker Hub.
 
